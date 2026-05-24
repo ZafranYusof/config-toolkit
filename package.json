@@ -1,0 +1,13 @@
+{
+  "name": "config-toolkit",
+  "version": "1.0.3",
+  "description": "Zero-dependency configuration loader with environment validation",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/config.test.js",
+    "validate": "node src/env-validator.js"
+  },
+  "keywords": ["config", "environment", "dotenv", "validation", "nodejs"],
+  "author": "RaizenXxx",
+  "license": "MIT"
+}
